@@ -1,0 +1,1 @@
+from app.api.hcp import router as hcp_router
